@@ -48,7 +48,7 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 * RODAR + TRIPLE: Rueda el triple de distancia
 ### GOLPEAR:
 * GOLPEAR + NEUTRO: No modifica nada
-* GOLPEAR + AGUA: El golpe
+* GOLPEAR + AGUA: El golpe deja agua temporal donde se haya realizado
 * GOLPEAR + FUEGO: El golpe realiza el doble de daño
 * GOLPEAR + AIRE: El golpe empuja al elemento
 * GOLPEAR + DOBLE: El golpe llega al doble de distancia
@@ -59,7 +59,7 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 * GOLPEAR + -NOS: El golpe afecta a todos los enemigos y a uno mismo
 ### DISPARAR:
 * DISPARAR + NEUTRO: No modifica nada
-* DISPARAR + AGUA: El disparo tiene la propiedad de agua
+* DISPARAR + AGUA: El disparo deja agua temporal por donde pasa
 * DISPARAR + FUEGO: El disparo realiza el doble de daño
 * DISPARAR + AIRE: El disparo empuja el elemento tras el impacto
 * DISPARAR + DOBLE: Se realizan dos disparos a 90o entre ellos
@@ -81,12 +81,29 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 * IMBUIR + -NOS: Se embuye a uno mismo y a todos los enemigos
 ### ARROJAR:
 * ARROJAR + NEUTRO: No modifica nada
-* ARROJAR + AGUA: Arroja al elemento
+* ARROJAR + AGUA: Arroja al elemento dejando agua temporal por donde pasa
 * ARROJAR + FUEGO: Arroja al elemento y le quita vida
 * ARROJAR + AIRE: Arroja al elemento a más distancia
 * ARROJAR + DOBLE: Arroja a dos elementos a 90o entre ellos del player
 * ARROJAR + TRIPLE: Arroja tres elementos, de frente y los dos del doble
-* ARROJAR + ÁREA: Se embuyen a los elementos adyacentes al player
-* ARROJAR + -ME: Se embuye a uno mismo
-* ARROJAR + -OS: Se embuyen a todos los enemigos
-* ARROJAR + -NOS: Se embuye a uno mismo y a todos los enemigos
+* ARROJAR + ÁREA: Arroja a los elementos adyacentes al player
+* ARROJAR + -ME: Se arroja a si mismo (hacia atras = realizar rodar hacia atrás)
+* ARROJAR + -OS: Arroja a todos los enemigos (en la dirección respectiva al player)
+* ARROJAR + -NOS: Se arroja a si mismo y a los enemigos
+### INVERTIR:
+* INVERTIR + NEUTRO: No modifica nada
+* INVERTIR + AGUA: Invierte el terreno de agua a tierra, o de tierra a agua
+* INVERTIR + FUEGO: Invierte el terreno de fuego a tierra, o de tierra a fuego
+* INVERTIR + AIRE: Invierte el terreno de aire a tierra, o de tierra a aire
+* INVERTIR + DOBLE: Invierte a dos elementos a 90o entre ellos del player
+* INVERTIR + TRIPLE: Invierte tres elementos, de frente y los dos del doble
+* INVERTIR + ÁREA: Invierte a los elementos adyacentes al player
+* INVERTIR + -ME: Se Invierte a si mismo (cambia su raza neutro a aire y viceversa, fuego a agua y viceversa)
+* INVERTIR + -OS: Invierte la raza de los enemigos
+* INVERTIR + -NOS: Se invierte a si mismo y a los enemigos
+# RAZAS
+La raza del player añade una modificación a todos sus verbos.
+Si el modificador que tiene ese verbo es el neutro, actuaría como: Verbo + Raza
+Si el modificador que tiene ese verbo es de tipo elemento (Agua
+
+
