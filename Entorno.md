@@ -9,7 +9,8 @@ A su vez, por encima de estos puede haber un elemento temporal:
 * AGUA. Un charco
 * FUEGO. Una llama
 * AIRE. Un torbellino
-Los temporales interactuan con los estados de la siguiente forma:
+
+## Los temporales interactuan con los estados de la siguiente forma:
 ### Temporal de AGUA
 1. Temporal de AGUA sobre Entorno de FUEGO, lo convierte en TIERRA (NEUTRO)
 2. Temporal de AGUA sobre Entorno de AIRE, desaparece el temporal de agua
