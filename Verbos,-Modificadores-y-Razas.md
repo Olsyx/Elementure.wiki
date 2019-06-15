@@ -105,8 +105,22 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 La raza del player añade una modificación a todos sus verbos.
 1. Si el modificador que tiene ese verbo es el neutro, actuaría como: Verbo + Raza
 2. Si el modificador que tiene ese verbo es de tipo elemento (Agua, Fuego, Aire), se modifica de la siguiente manera:
-* AGUA + RAZA.AGUA: nada
-* AGUA + RAZA.FUEGO: se neutralizan los modificadores de ese verbo, se hacen NEUTRO
-* AGUA + RAZA.AIRE: se añade el efecto 
+* RAZA.AGUA + AGUA: nada
+* RAZA.FUEGO + AGUA: se neutralizan los modificadores de ese verbo, se hacen NEUTRO
+* RAZA.AIRE + AGUA: se añade el efecto 
+
+* RAZA.AGUA + FUEGO: se añade el efecto
+* RAZA.FUEGO + FUEGO: nada
+* RAZA.AIRE + FUEGO: se neutralizan los modificadores de ese verbo, se hacen NEUTRO
+
+* RAZA.AGUA + AIRE: se neutralizan los modificadores de ese verbo, se hacen NEUTRO
+* RAZA.FUEGO + AIRE: se añade el efecto 
+* RAZA.AIRE + AIRE: nada
+
+
+
+
+
+
 
 
