@@ -4,6 +4,7 @@ Estos tienen:
 * Una cantidad de vida máxima
 * Una velocidad de movimiento
 * Un tiempo entre ataques
+* Un sensor para atacar
 
 ## SLIME (NEUTRO)
 * Se dirige en linea recta hacia el player
