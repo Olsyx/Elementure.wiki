@@ -8,7 +8,7 @@ Los Verbos que hay son:
 ## De actuación
 * **GOLPEAR** :El player realiza un ataque que llega a _x_ distancia de donde está mirando y hace _y_ de daño
 * **DISPARAR** :El player lanza un proyectil con la dirección que está mirando que hace _y_ de daño con el impacto
-* **IMBUIR** :El player dota de una armadura de 1 golpe al objeto con el que esté en contacto
+* **PROTEGER** :El player dota de una armadura de 1 golpe al objeto con el que esté en contacto
 * **ARROJAR** :El player lanza el ente con el que esté en contacto su cara en esa misma dirección. El ente avanza hasta llegar a un bloqueo
 * **INVERTIR** :El player cambia la dirección de mirada del enemigo que tenga en contacto con su cara
 # MODIFICADORES
@@ -68,17 +68,17 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 * DISPARAR + -ME: El disparo afecta a uno mismo
 * DISPARAR + -OS: El disparo sale en dirección de los enemigos
 * DISPARAR + -NOS: El disparo sale en dirección de los enemigos y de ti mismo
-### IMBUIR:
-* IMBUIR + NEUTRO: No modifica nada
-* IMBUIR + AGUA: Embuye el elemento en agua. Dura _x_ tiempo. Protege de ataques de agua y permite avanzar por este
-* IMBUIR + FUEGO: Embuye el elemento en fuego. Dura _x_ tiempo. Protege de ataques de fuego y permite avanzar por este
-* IMBUIR + AIRE: Embuye el elemento en aire. Dura _x_ tiempo. Protege de ataques de aire y permite avanzar por este
-* IMBUIR + DOBLE: Imbuye a dos elementos a 90o entre ellos del player
-* IMBUIR + TRIPLE: Se embuyen tres elementos, de frente y los dos del doble
-* IMBUIR + ÁREA: Se embuyen a los elementos adyacentes al player
-* IMBUIR + -ME: Se embuye a uno mismo
-* IMBUIR + -OS: Se embuyen a todos los enemigos
-* IMBUIR + -NOS: Se embuye a uno mismo y a todos los enemigos
+### PROTEGER:
+* PROTEGER + NEUTRO: No modifica nada
+* PROTEGER + AGUA: Embuye el elemento en agua. Dura _x_ tiempo. Protege de ataques de agua y permite avanzar por este
+* PROTEGER + FUEGO: Embuye el elemento en fuego. Dura _x_ tiempo. Protege de ataques de fuego y permite avanzar por este
+* PROTEGER + AIRE: Embuye el elemento en aire. Dura _x_ tiempo. Protege de ataques de aire y permite avanzar por este
+* PROTEGER + DOBLE: Imbuye a dos elementos a 90o entre ellos del player
+* PROTEGER + TRIPLE: Se embuyen tres elementos, de frente y los dos del doble
+* PROTEGER + ÁREA: Se embuyen a los elementos adyacentes al player
+* PROTEGER + -ME: Se embuye a uno mismo
+* PROTEGER + -OS: Se embuyen a todos los enemigos
+* PROTEGER + -NOS: Se embuye a uno mismo y a todos los enemigos
 ### ARROJAR:
 * ARROJAR + NEUTRO: No modifica nada
 * ARROJAR + AGUA: Arroja al elemento dejando agua temporal por donde pasa
