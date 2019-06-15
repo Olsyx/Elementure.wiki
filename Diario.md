@@ -1,1 +1,1 @@
-.
+.Preguntar por imagen a Adrian
