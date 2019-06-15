@@ -103,7 +103,10 @@ _Los verbos de movimiento **NUNCA** podrán mezclarse con los modificadores **Á
 * INVERTIR + -NOS: Se invierte a si mismo y a los enemigos
 # RAZAS
 La raza del player añade una modificación a todos sus verbos.
-Si el modificador que tiene ese verbo es el neutro, actuaría como: Verbo + Raza
-Si el modificador que tiene ese verbo es de tipo elemento (Agua
+1. Si el modificador que tiene ese verbo es el neutro, actuaría como: Verbo + Raza
+2. Si el modificador que tiene ese verbo es de tipo elemento (Agua, Fuego, Aire), se modifica de la siguiente manera:
+* AGUA + RAZA.AGUA: nada
+* AGUA + RAZA.FUEGO: se neutralizan los modificadores de ese verbo, se hacen NEUTRO
+* AGUA + RAZA.AIRE: se añade el efecto 
 
 
