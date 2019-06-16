@@ -15,9 +15,9 @@ Sonidos necesarios:
 * Disparo de AGUA
 * Disparo de AIRE
 * MOVIMIENTO sobre NEUTRO **DONE**
-* MOVIMIENTO sobre FUEGO
-* MOVIMIENTO sobre AGUA
-* MOVIMIENTO sobre AIRE
+* MOVIMIENTO sobre FUEGO **DONE**
+* MOVIMIENTO sobre AGUA **DONE**
+* MOVIMIENTO sobre AIRE **DONE**
 * SALTAR
 * RODAR
 * Sonido de salir sala
