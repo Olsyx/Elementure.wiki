@@ -30,10 +30,10 @@ Sonidos necesarios:
 * Morir Djinn _id:Death_Air_
 
 * Música de fondo
-** MainMenuMusic
-** GameMusic
-** WonAudio
-** LostAudio
+ * MainMenuMusic
+ * GameMusic
+ * WonAudio
+ * LostAudio
 
 
 
