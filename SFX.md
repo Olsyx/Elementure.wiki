@@ -29,7 +29,7 @@ Sonidos necesarios:
 * Morir Gorgona _id:Death_Water_
 * Morir Djinn _id:Death_Air_
 
-* Música de fondo
+## Música de fondo
  * MainMenuMusic
  * GameMusic
  * WonAudio
