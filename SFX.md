@@ -6,10 +6,14 @@ Sonidos necesarios:
 * Dañado por terreno FUEGO
 * Dañado por terreno AGUA
 * Dañado por terreno AIRE
-* Ataque neutro
-* Ataque de FUEGO
-* Ataque de AGUA
-* Ataque de AIRE
+* Golpe neutro
+* Golpe de FUEGO
+* Golpe de AGUA
+* Golpe de AIRE
+* Disparo neutro
+* Disparo de FUEGO
+* Disparo de AGUA
+* Disparo de AIRE
 * MOVIMIENTO sobre NEUTRO
 * MOVIMIENTO sobre FUEGO
 * MOVIMIENTO sobre AGUA
