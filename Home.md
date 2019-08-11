@@ -5,7 +5,9 @@ To the right you will find a summary of contents, each page defining a key aspec
 
 ## What is Elementure about?
 Funny you should ask that question.
+
 Elementure is about self-discoverment, awaking to find one's cage and breaking up with it. Our little gooey friend finds its life predetermined, a stepping stone for someone else to reach their happyness and glory. Slime too wants to be happy, and shall not wait around for others to prescribe its destiny.
+
 So it embarks on a journey, undergoing multiple identities and adquiring many skills, each contributing for it to find its own happy ending.
 
 ## Who are we?
